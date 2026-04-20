@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import Upp from "../components/RestaurantCard/Navbar";
+import Upp from "../components/RestaurantCard/Navbar.jsx";
 import res from "../Photos/rest_logo.png";
 import Scart from "../Photos/shopping_bag.png";
 import veg from "../Photos/veg.jpg";

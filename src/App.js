@@ -7,7 +7,7 @@ import Contact from "./page/Contact.jsx";
 import Restaurant from "./page/Restaurant.jsx";
 import OrderDetails from "./page/OrderDetails.jsx";
 import OrderHistory from "./page/OrderHistory.jsx";
-import { CartProvider } from "./context/CartContext";
+import { CartProvider } from "./context/CartContext.jsx";
 
 function App() {
   return (
